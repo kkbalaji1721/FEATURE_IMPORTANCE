@@ -1,0 +1,4 @@
+Baseline ROC-AUC (no features dropped): 1.0000
+K=5 dropped features, ROC-AUC=1.0000
+K=10 dropped features, ROC-AUC=1.0000
+K=20 dropped features, ROC-AUC=1.0000

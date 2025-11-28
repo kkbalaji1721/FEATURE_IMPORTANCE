@@ -1,0 +1,18 @@
+﻿<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <ProcessCreate onmatch="include">
+      <Image condition="begin with">C:\</Image>
+    </ProcessCreate>
+    <NetworkConnect onmatch="include">
+      <Image condition="begin with">C:\</Image>
+    </NetworkConnect>
+    <FileCreate onmatch="include">
+      <TargetFilename condition="contains">\Users\</TargetFilename>
+      <TargetFilename condition="contains">\Temp\</TargetFilename>
+    </FileCreate>
+    <RegistryEvent onmatch="include">
+      <TargetObject condition="contains">CurrentVersion\Run</TargetObject>
+      <TargetObject condition="contains">CurrentVersion\Windows\Run</TargetObject>
+    </RegistryEvent>
+  </EventFiltering>
+</Sysmon>

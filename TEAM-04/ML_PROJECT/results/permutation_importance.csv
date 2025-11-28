@@ -1,0 +1,11 @@
+feature,importance_mean
+NetworkBytes,0.034960000000000005
+CPUPercent,0.003979999999999995
+MemoryMB,0.002739999999999998
+ProcessName,0.0
+CommandLine,0.0
+UserName,0.0
+PPID,0.0
+PID,0.0
+SourceIP,0.0
+IsAdmin,0.0
